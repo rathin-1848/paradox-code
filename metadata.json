@@ -1,0 +1,6 @@
+{
+  "name": "Paradox Code",
+  "description": "Local-first, privacy-focused browser-based IDE by Paradox Orbit — Write. Build. Innovate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

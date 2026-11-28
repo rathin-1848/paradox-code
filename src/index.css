@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --pc-bg: #F8FAFC;
+  --pc-surface: #FFFFFF;
+  --pc-surface-elevated: #F1F5F9;
+  --pc-border: #E2E8F0;
+  --pc-text: #0F172A;
+  --pc-text-muted: #475569;
+  --pc-primary: #7C3AED;
+  --pc-secondary: #6366F1;
+  --pc-accent: #0891B2;
+  --pc-editor-bg: #FFFFFF;
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.dark {
+  --pc-bg: #0F172A;
+  --pc-surface: #111827;
+  --pc-surface-elevated: #1E293B;
+  --pc-border: #1F2937;
+  --pc-text: #F8FAFC;
+  --pc-text-muted: #94A3B8;
+  --pc-primary: #7C3AED;
+  --pc-secondary: #6366F1;
+  --pc-accent: #22D3EE;
+  --pc-editor-bg: #111827;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Plus Jakarta Sans", "DM Sans", sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Subtle custom scrollbars for IDE panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

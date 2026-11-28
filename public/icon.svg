@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="8"/>
+  <circle cx="256" cy="256" r="144" stroke="url(#orbitGrad)" stroke-width="22" stroke-linecap="round" stroke-dasharray="680 180"/>
+  <path d="M214 202L158 256L214 310" stroke="#F8FAFC" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M298 202L354 256L298 310" stroke="#22D3EE" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M272 186L240 326" stroke="#7C3AED" stroke-width="22" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="orbitGrad" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="0.55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
